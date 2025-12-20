@@ -21,8 +21,6 @@ A **responsive food delivery web application** that allows users to browse menus
 
 ## 🛠 Installation & Setup (Local)
 
-> *If your project includes backend, this guide assumes both frontend and backend setup.*
-
 1. **Clone the repository**
    ```bash
    https://github.com/kharoojn274/TomatoFoodDeliverySite.git
