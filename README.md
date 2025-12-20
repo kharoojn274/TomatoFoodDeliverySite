@@ -25,7 +25,7 @@ A **responsive food delivery web application** that allows users to browse menus
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/tomato-food-delivery.git
+   https://github.com/kharoojn274/TomatoFoodDeliverySite.git
    
 2. Install dependencies
 cd frontend
